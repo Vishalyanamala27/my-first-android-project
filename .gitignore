@@ -1,0 +1,23 @@
+# Android / Gradle
+*.iml
+.gradle/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Signing / secrets — never commit these
+*.jks
+*.keystore
+keystore.properties

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My 1st Project</string>
+
+    <string name="welcome_title">Hello, Android!</string>
+    <string name="module_label">Module 1 · Project 1</string>
+    <string name="welcome_message">My first Android app, built with Kotlin in Android Studio.</string>
+    <string name="tap_hint">Tap the button to try it out.</string>
+    <string name="tap_button">Tap Me</string>
+
+    <!-- Shown after tapping: handles "1 time" vs "2 times" correctly. -->
+    <plurals name="tap_count_message">
+        <item quantity="one">You tapped the button %d time.</item>
+        <item quantity="other">You tapped the button %d times.</item>
+    </plurals>
+</resources>
